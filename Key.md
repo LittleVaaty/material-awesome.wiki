@@ -1,0 +1,3 @@
+Key used:
+# = modkey
+* #z:
